@@ -1,7 +1,7 @@
 [project]
 name = "resume-critiquer"
 version = "0.1.0"
-description = "Add your description here"
+description = "AI-powered Streamlit resume analyzer with structured ATS and recruiter-style feedback"
 readme = "README.md"
 authors = [
     { name = "pr4dyumn4", email = "pradyumnajekumar@gmail.com" }
